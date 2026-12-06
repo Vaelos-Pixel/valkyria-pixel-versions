@@ -6,7 +6,7 @@ Toutes les nouveautés de Valkyria Pixel, de la plus récente à la plus ancienn
 *Décembre 2026*
 
 - Nouvel écran après la connexion : ton personnage en grand, avec décor de Noël animé (neige, aurore boréale, feu de camp, sapin décoré).
-- Tourne ton personnage en glissant ou avec Q / D, clique dessus pour le voir attaquer.
+- Tourne ton personnage en glissant ou avec Q / D.
 - Or, argent, niveau, puissance et temps de jeu affichés à droite.
 - L'historique complet des mises à jour est lisible directement sur l'écran de sélection.
 
