@@ -2,6 +2,12 @@
 
 Toutes les nouveautés de Valkyria Pixel, de la plus récente à la plus ancienne.
 
+## 1.0.8 · Correction des sorts
+*Décembre 2026*
+
+- Les sorts partent de nouveau de ton personnage : depuis la 1.0.7, le serveur ne recevait plus tes déplacements, et tes attaques partaient toujours de l'endroit où tu étais arrivé.
+- Viser juste à côté de ton personnage tire bien dans la direction du curseur, et non plus vers le bas ou à l'envers.
+
 ## 1.0.7 · Inventaire, poids et coffres
 *Décembre 2026*
 

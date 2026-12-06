@@ -1,10 +1,19 @@
 {
-  "version": "1.0.7",
-  "file": "valkyria-1.0.7.zip",
-  "sha256": "1b1e705f24f5dc0721977188aed09b9156268e5cd61cd86c340f9956e6d7af9f",
-  "size": 6684771,
-  "notes": "Inventaire, poids et coffres",
+  "version": "1.0.8",
+  "file": "valkyria-1.0.8.zip",
+  "sha256": "73339337401bde2573a157b33e60c0390c37525075b57b07138aecf5e11a37e2",
+  "size": 6686626,
+  "notes": "Correction des sorts",
   "history": [
+    {
+      "v": "1.0.8",
+      "date": "Décembre 2026",
+      "title": "Correction des sorts",
+      "items": [
+        "Les sorts partent de nouveau de ton personnage : depuis la 1.0.7, le serveur ne recevait plus tes déplacements, et tes attaques partaient toujours de l'endroit où tu étais arrivé.",
+        "Viser juste à côté de ton personnage tire bien dans la direction du curseur, et non plus vers le bas ou à l'envers."
+      ]
+    },
     {
       "v": "1.0.7",
       "date": "Décembre 2026",
@@ -100,10 +109,10 @@
       ]
     }
   ],
-  "date": "2026-12-06T19:44:59.406Z",
   "launcher": {
     "version": "1.0.6",
     "file": "launcher-1.0.6.zip",
     "sha256": "d48635200d466985e401adcea15778dd9c2731bf6d788fb41072a61bc8d841cc"
-  }
+  },
+  "date": "2026-12-06T21:18:43.842Z"
 }

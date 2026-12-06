@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/jeu-1.0.7-6c4cd6?style=for-the-badge" alt="Version du jeu 1.0.7">
+  <img src="https://img.shields.io/badge/jeu-1.0.8-6c4cd6?style=for-the-badge" alt="Version du jeu 1.0.8">
   <img src="https://img.shields.io/badge/launcher-1.0.6-2fae5c?style=for-the-badge" alt="Version du launcher 1.0.6">
   <img src="https://img.shields.io/badge/plateforme-Windows-1f6feb?style=for-the-badge" alt="Windows">
 </p>
@@ -40,14 +40,10 @@ Le launcher s'occupe de tout :
 - quand le launcher lui-même a une nouvelle version, une petite bulle apparaît au-dessus du bouton ;
 - le lien **Nouveautés** affiche le détail de chaque version.
 
-## Dernière version : 1.0.7 · Inventaire, poids et coffres
+## Dernière version : 1.0.8 · Correction des sorts
 
-- Inventaire plus grand : 48 cases. Glisse les objets pour les ranger où tu veux, ou glisse-les sur ton personnage pour les équiper.
-- Les potions, la nourriture et les cartes de donjon sont maintenant dans le sac, en piles. Clic sur une potion ou un repas : il passe dans la barre rapide.
-- Système de poids : chaque objet et chaque ressource pèse. Au-delà de ta charge, tu ralentis ; à 160 %, tu ne peux plus rien ramasser. La Force augmente la charge.
-- Coffre du bourg : plusieurs coffres avec des onglets à ton nom (clique sur le nom pour le changer). Chaque coffre a une charge maximale, et tu peux y ranger tes ressources.
-- Nouveaux coffres à acheter avec de l'argent : de 60 000 à 4,8 millions. Le Premium donne +50 % de charge dans chaque coffre.
-- Les clics lancent tes sorts même quand la souris est sur le fond d'une fenêtre ouverte (inventaire, coffre...).
+- Les sorts partent de nouveau de ton personnage : depuis la 1.0.7, le serveur ne recevait plus tes déplacements, et tes attaques partaient toujours de l'endroit où tu étais arrivé.
+- Viser juste à côté de ton personnage tire bien dans la direction du curseur, et non plus vers le bas ou à l'envers.
 
 Toutes les versions : [historique complet](CHANGELOG.md).
 
