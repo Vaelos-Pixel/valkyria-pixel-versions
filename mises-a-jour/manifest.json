@@ -1,10 +1,21 @@
 {
-  "version": "1.0.8",
-  "file": "valkyria-1.0.8.zip",
-  "sha256": "73339337401bde2573a157b33e60c0390c37525075b57b07138aecf5e11a37e2",
-  "size": 6686626,
-  "notes": "Correction des sorts",
+  "version": "1.0.9",
+  "file": "valkyria-1.0.9.zip",
+  "sha256": "d45d1a53298b52d75783238f679b899579203bd20cb54c767dcc078f0f9e8739",
+  "size": 6693271,
+  "notes": "Écran de sélection repensé",
   "history": [
+    {
+      "v": "1.0.9",
+      "date": "Décembre 2026",
+      "title": "Écran de sélection repensé",
+      "items": [
+        "Nouvel écran après la connexion : ton personnage en grand, avec décor de Noël animé (neige, aurore boréale, feu de camp, sapin décoré).",
+        "Tourne ton personnage en glissant ou avec Q / D, clique dessus pour le voir attaquer.",
+        "Or, argent, niveau, puissance et temps de jeu affichés à droite.",
+        "L'historique complet des mises à jour est lisible directement sur l'écran de sélection."
+      ]
+    },
     {
       "v": "1.0.8",
       "date": "Décembre 2026",
@@ -114,5 +125,5 @@
     "file": "launcher-1.0.6.zip",
     "sha256": "d48635200d466985e401adcea15778dd9c2731bf6d788fb41072a61bc8d841cc"
   },
-  "date": "2026-12-06T21:18:43.842Z"
+  "date": "2026-12-06T23:12:17.600Z"
 }

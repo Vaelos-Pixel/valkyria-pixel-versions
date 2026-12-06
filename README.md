@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/jeu-1.0.8-6c4cd6?style=for-the-badge" alt="Version du jeu 1.0.8">
+  <img src="https://img.shields.io/badge/jeu-1.0.9-6c4cd6?style=for-the-badge" alt="Version du jeu 1.0.9">
   <img src="https://img.shields.io/badge/launcher-1.0.6-2fae5c?style=for-the-badge" alt="Version du launcher 1.0.6">
   <img src="https://img.shields.io/badge/plateforme-Windows-1f6feb?style=for-the-badge" alt="Windows">
 </p>
@@ -40,10 +40,12 @@ Le launcher s'occupe de tout :
 - quand le launcher lui-même a une nouvelle version, une petite bulle apparaît au-dessus du bouton ;
 - le lien **Nouveautés** affiche le détail de chaque version.
 
-## Dernière version : 1.0.8 · Correction des sorts
+## Dernière version : 1.0.9 · Écran de sélection repensé
 
-- Les sorts partent de nouveau de ton personnage : depuis la 1.0.7, le serveur ne recevait plus tes déplacements, et tes attaques partaient toujours de l'endroit où tu étais arrivé.
-- Viser juste à côté de ton personnage tire bien dans la direction du curseur, et non plus vers le bas ou à l'envers.
+- Nouvel écran après la connexion : ton personnage en grand, avec décor de Noël animé (neige, aurore boréale, feu de camp, sapin décoré).
+- Tourne ton personnage en glissant ou avec Q / D, clique dessus pour le voir attaquer.
+- Or, argent, niveau, puissance et temps de jeu affichés à droite.
+- L'historique complet des mises à jour est lisible directement sur l'écran de sélection.
 
 Toutes les versions : [historique complet](CHANGELOG.md).
 
