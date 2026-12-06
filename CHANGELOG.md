@@ -1,0 +1,73 @@
+# Historique des versions
+
+Toutes les nouveautés de Valkyria Pixel, de la plus récente à la plus ancienne.
+
+## 1.0.7 · Inventaire, poids et coffres
+*Décembre 2026*
+
+- Inventaire plus grand : 48 cases. Glisse les objets pour les ranger où tu veux, ou glisse-les sur ton personnage pour les équiper.
+- Les potions, la nourriture et les cartes de donjon sont maintenant dans le sac, en piles. Clic sur une potion ou un repas : il passe dans la barre rapide.
+- Système de poids : chaque objet et chaque ressource pèse. Au-delà de ta charge, tu ralentis ; à 160 %, tu ne peux plus rien ramasser. La Force augmente la charge.
+- Coffre du bourg : plusieurs coffres avec des onglets à ton nom (clique sur le nom pour le changer). Chaque coffre a une charge maximale, et tu peux y ranger tes ressources.
+- Nouveaux coffres à acheter avec de l'argent : de 60 000 à 4,8 millions. Le Premium donne +50 % de charge dans chaque coffre.
+- Les clics lancent tes sorts même quand la souris est sur le fond d'une fenêtre ouverte (inventaire, coffre...).
+
+## 1.0.6 · Capes et maîtrises
+*Décembre 2026*
+
+- Nouvel emplacement : la cape (dos). Elle donne de la mana max et de la régénération de mana.
+- Six capes, chacune avec son passif : arcaniste (dégâts des sorts), gardien (dégâts subis réduits), ombre (recharge des sorts), sang (vie par seconde), rage (coups critiques), vent (vitesse d'attaque).
+- La fiche de l'ennemi s'affiche à droite de ton portrait quand ta souris passe dessus, sans cliquer.
+- Un sort non appris dans la barre (cadenas) le dit quand tu appuies sur sa touche : ouvre les compétences avec P pour l'apprendre.
+- Les maîtrises des armes et des équipements montent 4 fois moins vite.
+
+## 1.0.5 · Statistiques et actualités
+*Décembre 2026*
+
+- Nouveau bouton 📊 à côté des FPS : dégâts infligés, DPS moyen, plus gros coup, ennemis tués et argent ramassé depuis ton entrée dans la zone ou le donjon.
+- Nouveau bouton 📰 : les actualités de toutes les mises à jour, directement dans le jeu.
+- Les cartes de donjon coûtent plus cher : environ la moitié de l'argent ramassé pendant le donjon.
+- Le launcher affiche la liste des versions avec leurs nouveautés.
+
+## 1.0.4 · Butin plus rare, donjons plus durs
+*Décembre 2026*
+
+- Butin beaucoup plus rare : les épiques deviennent précieux. Les élites, les boss et les difficultés élevées donnent de meilleures chances.
+- Puissance d'équipement recommandée dans chaque zone et chaque donjon : sous ce niveau, les monstres frappent plus fort et encaissent mieux. On progresse palier par palier.
+- L'argent tombe au sol en pièces : passe dessus pour les ramasser.
+- Coffre du boss : il s'ouvre sur une fenêtre où tu choisis les objets. Plus d'argent dans le coffre.
+- Clique sur un ennemi pour voir sa fiche en haut à gauche : portrait, palier et vie.
+- Donjons repensés : l'entrée dans un coin, le boss dans le coin opposé, des antichambres calmes, un nouveau portail et des murs plus beaux.
+- Survole un objet dans un sac de butin pour voir sa fiche complète.
+
+## 1.0.3 · Butin au sol et donjons repensés
+*Décembre 2026*
+
+- Le butin tombe au sol dans un petit sac : approche-toi et appuie sur E (ou clique dessus) pour choisir les objets à prendre, ou « Tout prendre ».
+- Moins de monstres dans les zones ouvertes, mieux répartis.
+- 3 donjons différents tirés au hasard à chaque carte : Crypte oubliée, Cavernes de cristal et Temple englouti, chacun avec ses monstres et son boss.
+- Donjons beaucoup plus grands : 8 salles, 2 salles annexes, murs de pierre, torches, tapis, flaques, cristaux, piliers moussus…
+- Dans les donjons, les monstres tués ne réapparaissent plus.
+- La caméra s'arrête aux piliers de sortie, ta silhouette reste visible derrière les bâtiments, et la glissade (Maj) a son propre bruit.
+
+## 1.0.2 · Le bourg repensé
+*Décembre 2026*
+
+- Bourg fortifié : remparts, tours crénelées, marché de Noël, parc, étang avec ponton et barque.
+- Chaque artisan est placé près de la porte de sa matière (Fondeur au nord, Tanneur à l'est, Tisserande au sud, Menuisier à l'ouest).
+- Carte de la zone sur N, carte du monde sur M.
+- Changer de personnage depuis les paramètres (O).
+
+## 1.0.1 · Confort de jeu
+*Décembre 2026*
+
+- Vitesse de déplacement identique dans toutes les directions.
+- Bruits de pas selon le sol.
+- Argent des monstres selon leur vraie force, prix des cartes de donjon revus.
+
+## 1.0.0 · Première version
+*Décembre 2026*
+
+- Le monde ouvert : 68 zones autour du bourg, paliers T1 à T8, métiers de récolte et d'artisanat.
+- 6 classes, compétences, maîtrises, attributs et prestige.
+- Hôtel des ventes, banque, forgeron et donjons solo.

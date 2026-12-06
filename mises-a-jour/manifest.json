@@ -1,0 +1,109 @@
+{
+  "version": "1.0.7",
+  "file": "valkyria-1.0.7.zip",
+  "sha256": "1b1e705f24f5dc0721977188aed09b9156268e5cd61cd86c340f9956e6d7af9f",
+  "size": 6684771,
+  "notes": "Inventaire, poids et coffres",
+  "history": [
+    {
+      "v": "1.0.7",
+      "date": "Décembre 2026",
+      "title": "Inventaire, poids et coffres",
+      "items": [
+        "Inventaire plus grand : 48 cases. Glisse les objets pour les ranger où tu veux, ou glisse-les sur ton personnage pour les équiper.",
+        "Les potions, la nourriture et les cartes de donjon sont maintenant dans le sac, en piles. Clic sur une potion ou un repas : il passe dans la barre rapide.",
+        "Système de poids : chaque objet et chaque ressource pèse. Au-delà de ta charge, tu ralentis ; à 160 %, tu ne peux plus rien ramasser. La Force augmente la charge.",
+        "Coffre du bourg : plusieurs coffres avec des onglets à ton nom (clique sur le nom pour le changer). Chaque coffre a une charge maximale, et tu peux y ranger tes ressources.",
+        "Nouveaux coffres à acheter avec de l'argent : de 60 000 à 4,8 millions. Le Premium donne +50 % de charge dans chaque coffre.",
+        "Les clics lancent tes sorts même quand la souris est sur le fond d'une fenêtre ouverte (inventaire, coffre...)."
+      ]
+    },
+    {
+      "v": "1.0.6",
+      "date": "Décembre 2026",
+      "title": "Capes et maîtrises",
+      "items": [
+        "Nouvel emplacement : la cape (dos). Elle donne de la mana max et de la régénération de mana.",
+        "Six capes, chacune avec son passif : arcaniste (dégâts des sorts), gardien (dégâts subis réduits), ombre (recharge des sorts), sang (vie par seconde), rage (coups critiques), vent (vitesse d'attaque).",
+        "La fiche de l'ennemi s'affiche à droite de ton portrait quand ta souris passe dessus, sans cliquer.",
+        "Un sort non appris dans la barre (cadenas) le dit quand tu appuies sur sa touche : ouvre les compétences avec P pour l'apprendre.",
+        "Les maîtrises des armes et des équipements montent 4 fois moins vite."
+      ]
+    },
+    {
+      "v": "1.0.5",
+      "date": "Décembre 2026",
+      "title": "Statistiques et actualités",
+      "items": [
+        "Nouveau bouton 📊 à côté des FPS : dégâts infligés, DPS moyen, plus gros coup, ennemis tués et argent ramassé depuis ton entrée dans la zone ou le donjon.",
+        "Nouveau bouton 📰 : les actualités de toutes les mises à jour, directement dans le jeu.",
+        "Les cartes de donjon coûtent plus cher : environ la moitié de l'argent ramassé pendant le donjon.",
+        "Le launcher affiche la liste des versions avec leurs nouveautés."
+      ]
+    },
+    {
+      "v": "1.0.4",
+      "date": "Décembre 2026",
+      "title": "Butin plus rare, donjons plus durs",
+      "items": [
+        "Butin beaucoup plus rare : les épiques deviennent précieux. Les élites, les boss et les difficultés élevées donnent de meilleures chances.",
+        "Puissance d'équipement recommandée dans chaque zone et chaque donjon : sous ce niveau, les monstres frappent plus fort et encaissent mieux. On progresse palier par palier.",
+        "L'argent tombe au sol en pièces : passe dessus pour les ramasser.",
+        "Coffre du boss : il s'ouvre sur une fenêtre où tu choisis les objets. Plus d'argent dans le coffre.",
+        "Clique sur un ennemi pour voir sa fiche en haut à gauche : portrait, palier et vie.",
+        "Donjons repensés : l'entrée dans un coin, le boss dans le coin opposé, des antichambres calmes, un nouveau portail et des murs plus beaux.",
+        "Survole un objet dans un sac de butin pour voir sa fiche complète."
+      ]
+    },
+    {
+      "v": "1.0.3",
+      "date": "Décembre 2026",
+      "title": "Butin au sol et donjons repensés",
+      "items": [
+        "Le butin tombe au sol dans un petit sac : approche-toi et appuie sur E (ou clique dessus) pour choisir les objets à prendre, ou « Tout prendre ».",
+        "Moins de monstres dans les zones ouvertes, mieux répartis.",
+        "3 donjons différents tirés au hasard à chaque carte : Crypte oubliée, Cavernes de cristal et Temple englouti, chacun avec ses monstres et son boss.",
+        "Donjons beaucoup plus grands : 8 salles, 2 salles annexes, murs de pierre, torches, tapis, flaques, cristaux, piliers moussus…",
+        "Dans les donjons, les monstres tués ne réapparaissent plus.",
+        "La caméra s'arrête aux piliers de sortie, ta silhouette reste visible derrière les bâtiments, et la glissade (Maj) a son propre bruit."
+      ]
+    },
+    {
+      "v": "1.0.2",
+      "date": "Décembre 2026",
+      "title": "Le bourg repensé",
+      "items": [
+        "Bourg fortifié : remparts, tours crénelées, marché de Noël, parc, étang avec ponton et barque.",
+        "Chaque artisan est placé près de la porte de sa matière (Fondeur au nord, Tanneur à l'est, Tisserande au sud, Menuisier à l'ouest).",
+        "Carte de la zone sur N, carte du monde sur M.",
+        "Changer de personnage depuis les paramètres (O)."
+      ]
+    },
+    {
+      "v": "1.0.1",
+      "date": "Décembre 2026",
+      "title": "Confort de jeu",
+      "items": [
+        "Vitesse de déplacement identique dans toutes les directions.",
+        "Bruits de pas selon le sol.",
+        "Argent des monstres selon leur vraie force, prix des cartes de donjon revus."
+      ]
+    },
+    {
+      "v": "1.0.0",
+      "date": "Décembre 2026",
+      "title": "Première version",
+      "items": [
+        "Le monde ouvert : 68 zones autour du bourg, paliers T1 à T8, métiers de récolte et d'artisanat.",
+        "6 classes, compétences, maîtrises, attributs et prestige.",
+        "Hôtel des ventes, banque, forgeron et donjons solo."
+      ]
+    }
+  ],
+  "date": "2026-12-06T19:44:59.406Z",
+  "launcher": {
+    "version": "1.0.6",
+    "file": "launcher-1.0.6.zip",
+    "sha256": "d48635200d466985e401adcea15778dd9c2731bf6d788fb41072a61bc8d841cc"
+  }
+}
