@@ -1,10 +1,27 @@
 {
-  "version": "1.0.13",
-  "file": "valkyria-1.0.13.zip",
-  "sha256": "97dec101cdec1b75f04892efdd654290ae6c08c9c03e66f8427b425a3299ed9b",
-  "size": 6705482,
-  "notes": "Montures, outils et encyclopédie",
+  "version": "1.0.14",
+  "file": "valkyria-1.0.14.zip",
+  "sha256": "970b36bbe40fd31ab0e75d54e82a025f8d62dd5abb23303fd0eba1c85eaa0c68",
+  "size": 6714999,
+  "notes": "Enchantements, durabilité et amis",
   "history": [
+    {
+      "v": "1.0.14",
+      "date": "Décembre 2026",
+      "title": "Enchantements, durabilité et amis",
+      "items": [
+        "Les raretés deviennent des enchantements : sans enchantement, puis Enchantement 1 à 4 (T4.1, T4.2…), plus fort à chaque rang.",
+        "Durabilité : chaque mort retire 10 de durabilité à tout ce que tu portes. À 0, l'objet est cassé et ne donne plus rien.",
+        "Nouveau PNJ : le Réparateur, à côté de la forge, remet ton équipement, tes outils, ton sac et ta monture à neuf.",
+        "Montures : elles ont une barre de vie et prennent les coups à ta place. À 0, tu tombes et elle met 30 s à revenir.",
+        "Quand tu descends de ta monture, elle reste sur place dans un cercle : si tu en sors, elle part (2 s pour la rappeler avec X).",
+        "Écurie et encyclopédie plus détaillées (vie, charge, vitesse, histoire de chaque monture) et charge maximale détaillée dans l'inventaire.",
+        "Mort : tu tombes à terre 15 s et ta vie remonte, puis tu te relèves sur place avec 5 s d'immunité contre les monstres.",
+        "Les monstres réapparaissent beaucoup plus lentement, te poursuivent plus loin et ripostent dès que tu les frappes.",
+        "Liste d'amis : touche U ou bouton 👥 (ajout par nom, en ligne ou non, zone, message privé).",
+        "Le cadre Premium est maintenant tout en bas de la fenêtre Personnage."
+      ]
+    },
     {
       "v": "1.0.13",
       "date": "Décembre 2026",
@@ -170,5 +187,5 @@
     "file": "launcher-1.0.7.zip",
     "sha256": "d600a5512f1f087d3eb32b809edfc615417b1317476b0d8003ba5ce90d8ebecd"
   },
-  "date": "2026-12-07T14:47:22.228Z"
+  "date": "2026-12-07T15:22:29.553Z"
 }

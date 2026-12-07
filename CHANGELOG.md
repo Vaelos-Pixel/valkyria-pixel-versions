@@ -2,6 +2,20 @@
 
 Toutes les nouveautés de Valkyria Pixel, de la plus récente à la plus ancienne.
 
+## 1.0.14 · Enchantements, durabilité et amis
+*Décembre 2026*
+
+- Les raretés deviennent des enchantements : sans enchantement, puis Enchantement 1 à 4 (T4.1, T4.2…), plus fort à chaque rang.
+- Durabilité : chaque mort retire 10 de durabilité à tout ce que tu portes. À 0, l'objet est cassé et ne donne plus rien.
+- Nouveau PNJ : le Réparateur, à côté de la forge, remet ton équipement, tes outils, ton sac et ta monture à neuf.
+- Montures : elles ont une barre de vie et prennent les coups à ta place. À 0, tu tombes et elle met 30 s à revenir.
+- Quand tu descends de ta monture, elle reste sur place dans un cercle : si tu en sors, elle part (2 s pour la rappeler avec X).
+- Écurie et encyclopédie plus détaillées (vie, charge, vitesse, histoire de chaque monture) et charge maximale détaillée dans l'inventaire.
+- Mort : tu tombes à terre 15 s et ta vie remonte, puis tu te relèves sur place avec 5 s d'immunité contre les monstres.
+- Les monstres réapparaissent beaucoup plus lentement, te poursuivent plus loin et ripostent dès que tu les frappes.
+- Liste d'amis : touche U ou bouton 👥 (ajout par nom, en ligne ou non, zone, message privé).
+- Le cadre Premium est maintenant tout en bas de la fenêtre Personnage.
+
 ## 1.0.13 · Montures, outils et encyclopédie
 *Décembre 2026*
 

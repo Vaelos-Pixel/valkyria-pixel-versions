@@ -41,12 +41,13 @@ Le launcher s'occupe de tout :
 - quand le launcher lui-même a une nouvelle version, une petite bulle apparaît au-dessus du bouton ;
 - le lien **Nouveautés** affiche le détail de chaque version.
 
-## Dernière version : 1.0.13 · Montures, outils et encyclopédie
+## Dernière version : 1.0.14 · Enchantements, durabilité et amis
 
-- Montures chez le palefrenier : 7 montures, chacune porte un poids différent (touche X pour monter).
-- Outils à équiper dans l'inventaire, fabriqués au palier voulu, et sacs de voyage pour porter plus.
-- Animation de récolte, dégâts fixes sur les armes, puissance d'attributs.
-- Encyclopédie de tous les objets du jeu (touche L).
+- Les raretés deviennent des enchantements (Enchantement 1 à 4), plus forts à chaque rang.
+- Durabilité sur l'équipement et les montures, et un Réparateur au bourg.
+- Les montures ont leur propre barre de vie et t'attendent dans un cercle quand tu descends.
+- À la mort, tu restes à terre 15 s puis tu te relèves avec 5 s d'immunité.
+- Liste d'amis (touche U).
 
 Toutes les versions : [historique complet](CHANGELOG.md).
 
