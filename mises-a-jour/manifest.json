@@ -1,16 +1,17 @@
 {
-  "version": "1.0.28",
-  "file": "valkyria-1.0.28.zip",
-  "sha256": "8958cb62bb470cc0fa25ccf5088ab0e6efa1847e8f76a6bb5cccb654175ba8d8",
-  "size": 7553500,
-  "notes": "Montures dessinées",
+  "version": "1.0.29",
+  "file": "valkyria-1.0.29.zip",
+  "sha256": "645cb8d3d4699b7cce6c9c438fcb1436413b089f7408ec6ff096b522271a3e75",
+  "size": 6790014,
+  "notes": "Montures en 3D",
   "history": [
     {
-      "v": "1.0.28",
+      "v": "1.0.29",
       "date": "Décembre 2026",
-      "title": "Montures dessinées",
+      "title": "Montures en 3D",
       "items": [
-        "Les montures du jeu reprennent exactement les dessins de ton image : cheval, loup des neiges, mammouth laineux, tigre de sable et autruche, avec leur selle, leurs sacoches et leur couverture roulée. Elles se retournent selon ta direction (profil, face, dos quand le dessin existe)."
+        "Les montures sont maintenant de vrais modèles 3D animés (cheval, bœuf, loup, mammouth, autruche, tigre de sable) avec selle, sacoches, couverture roulée et plastron comme sur ton image. Elles galopent, se retournent et se jouent comme avant.",
+        "Le bœuf de trait est de retour. Le cavalier est assis, les deux mains sur les rênes, et les couleurs du personnage sont plus riches, dans l'esprit des dessins."
       ]
     },
     {
@@ -346,5 +347,5 @@
     "file": "launcher-1.0.8.zip",
     "sha256": "263c0d803779a77b0aa5c451d59e82afce5ffdf2aa0e2d310db0191887aa9a6e"
   },
-  "date": "2026-12-07T22:55:50.061Z"
+  "date": "2026-12-07T23:04:10.972Z"
 }

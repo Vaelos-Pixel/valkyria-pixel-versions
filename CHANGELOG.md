@@ -2,6 +2,12 @@
 
 Toutes les nouveautés de Valkyria Pixel, de la plus récente à la plus ancienne.
 
+## 1.0.29 · Montures en 3D
+*Décembre 2026*
+
+- Les montures sont maintenant de vrais modèles 3D animés (cheval, bœuf, loup, mammouth, autruche, tigre de sable) avec selle, sacoches, couverture roulée et plastron comme sur ton image. Elles galopent, se retournent et se jouent comme avant.
+- Le bœuf de trait est de retour. Le cavalier est assis, les deux mains sur les rênes, et les couleurs du personnage sont plus riches, dans l'esprit des dessins.
+
 ## 1.0.28 · Montures dessinées
 *Décembre 2026*
 
