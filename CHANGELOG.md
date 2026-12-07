@@ -2,6 +2,15 @@
 
 Toutes les nouveautés de Valkyria Pixel, de la plus récente à la plus ancienne.
 
+## 1.0.26 · Le bourg des artisans
+*Décembre 2026*
+
+- Le cœur du bourg est refait d'après ta maquette : la grande place ronde est pavée en cercles autour du sapin, et toutes les boutiques se serrent autour d'elle, dans quatre îlots entièrement pavés.
+- Chaque artisan a maintenant son atelier ouvert en volume, où l'on voit tout le travail : forge avec foyer de braises, hotte, enclume, tas de charbon et râtelier d'armes ; fonderie avec son four et ses lingots ; ateliers des outils, du menuisier, de la tisserande, du tanneur et du poissonnier, chacun avec son auvent rayé, son comptoir, son établi, ses étagères et son enseigne suspendue.
+- Nouvel hôtel des ventes : grande maison à colombages au toit rouge enneigé, porche sous un auvent rouge festonné avec comptoir, coffres, lanternes et bannières à la balance.
+- Disposition : hôtel des ventes et coffre au nord-ouest de la place, fonderie, outils et téléporteur au nord-est, forge, menuisier et tisserande au sud-ouest, auberge et tanneur au sud-est. Un petit marché coloré s'installe au nord.
+- Les rues sont en pavés gris bien dégagés : il ne reste qu'un peu de neige le long des bordures.
+
 ## 1.0.25 · Nouveau bourg, ailes et chapeaux
 *Décembre 2026*
 

@@ -1,10 +1,22 @@
 {
-  "version": "1.0.25",
-  "file": "valkyria-1.0.25.zip",
-  "sha256": "c89a5f0f5aab1065d7f9a0aaa32dd0bdc48cc3a8772a291924d2e8a57414cdc7",
-  "size": 6783126,
-  "notes": "Nouveau bourg, ailes et chapeaux",
+  "version": "1.0.26",
+  "file": "valkyria-1.0.26.zip",
+  "sha256": "406605b19996a96a7ee4b24712ed53133a84bba765aad85334af28a973c0991f",
+  "size": 6788600,
+  "notes": "Le bourg des artisans",
   "history": [
+    {
+      "v": "1.0.26",
+      "date": "Décembre 2026",
+      "title": "Le bourg des artisans",
+      "items": [
+        "Le cœur du bourg est refait d'après ta maquette : la grande place ronde est pavée en cercles autour du sapin, et toutes les boutiques se serrent autour d'elle, dans quatre îlots entièrement pavés.",
+        "Chaque artisan a maintenant son atelier ouvert en volume, où l'on voit tout le travail : forge avec foyer de braises, hotte, enclume, tas de charbon et râtelier d'armes ; fonderie avec son four et ses lingots ; ateliers des outils, du menuisier, de la tisserande, du tanneur et du poissonnier, chacun avec son auvent rayé, son comptoir, son établi, ses étagères et son enseigne suspendue.",
+        "Nouvel hôtel des ventes : grande maison à colombages au toit rouge enneigé, porche sous un auvent rouge festonné avec comptoir, coffres, lanternes et bannières à la balance.",
+        "Disposition : hôtel des ventes et coffre au nord-ouest de la place, fonderie, outils et téléporteur au nord-est, forge, menuisier et tisserande au sud-ouest, auberge et tanneur au sud-est. Un petit marché coloré s'installe au nord.",
+        "Les rues sont en pavés gris bien dégagés : il ne reste qu'un peu de neige le long des bordures."
+      ]
+    },
     {
       "v": "1.0.25",
       "date": "Décembre 2026",
@@ -317,5 +329,5 @@
     "file": "launcher-1.0.8.zip",
     "sha256": "263c0d803779a77b0aa5c451d59e82afce5ffdf2aa0e2d310db0191887aa9a6e"
   },
-  "date": "2026-12-07T20:30:56.035Z"
+  "date": "2026-12-07T22:45:10.158Z"
 }
