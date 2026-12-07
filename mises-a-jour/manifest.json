@@ -1,10 +1,23 @@
 {
-  "version": "1.0.21",
-  "file": "valkyria-1.0.21.zip",
-  "sha256": "b9a040ea9fb1ae6805dfe40d93f616e468bd84cbdb8117e784c746f5f25c1e3c",
-  "size": 6733225,
-  "notes": "Héros au style chibi",
+  "version": "1.0.22",
+  "file": "valkyria-1.0.22.zip",
+  "sha256": "d979aa567b683cce92e7e1e85da0bb26c4afc1eb006a9efdc83332fd0d83bd22",
+  "size": 6753080,
+  "notes": "Un décor plus beau",
   "history": [
+    {
+      "v": "1.0.22",
+      "date": "Décembre 2026",
+      "title": "Un décor plus beau",
+      "items": [
+        "Nouvelles textures libres de droits (pack CC0 de Kenney) sur les maisons : murs en crépi ou en pierre taillée, soubassements en pavés, portes en bois.",
+        "Vrais toits en tuiles. En hiver, la neige couvre le haut du toit, les dernières rangées de tuiles restent visibles et des stalactites pendent du bord.",
+        "Remparts et tours en pierre de taille, cheminées en briques.",
+        "Arbres redessinés : feuillus en grappes avec ombre et lumière, sapins en étages de branches.",
+        "Coffres refaits en planches, cerclages de fer et serrure dorée.",
+        "Rues aux pavés plus grands et plus nets, herbe et terre plus détaillées dans les zones."
+      ]
+    },
     {
       "v": "1.0.21",
       "date": "Décembre 2026",
@@ -262,5 +275,5 @@
     "file": "launcher-1.0.8.zip",
     "sha256": "263c0d803779a77b0aa5c451d59e82afce5ffdf2aa0e2d310db0191887aa9a6e"
   },
-  "date": "2026-12-07T18:26:44.276Z"
+  "date": "2026-12-07T18:39:55.023Z"
 }

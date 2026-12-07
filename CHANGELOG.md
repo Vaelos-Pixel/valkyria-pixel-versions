@@ -2,6 +2,16 @@
 
 Toutes les nouveautés de Valkyria Pixel, de la plus récente à la plus ancienne.
 
+## 1.0.22 · Un décor plus beau
+*Décembre 2026*
+
+- Nouvelles textures libres de droits (pack CC0 de Kenney) sur les maisons : murs en crépi ou en pierre taillée, soubassements en pavés, portes en bois.
+- Vrais toits en tuiles. En hiver, la neige couvre le haut du toit, les dernières rangées de tuiles restent visibles et des stalactites pendent du bord.
+- Remparts et tours en pierre de taille, cheminées en briques.
+- Arbres redessinés : feuillus en grappes avec ombre et lumière, sapins en étages de branches.
+- Coffres refaits en planches, cerclages de fer et serrure dorée.
+- Rues aux pavés plus grands et plus nets, herbe et terre plus détaillées dans les zones.
+
 ## 1.0.21 · Héros au style chibi
 *Décembre 2026*
 
