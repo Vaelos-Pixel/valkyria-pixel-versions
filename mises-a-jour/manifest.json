@@ -1,10 +1,24 @@
 {
-  "version": "1.0.23",
-  "file": "valkyria-1.0.23.zip",
-  "sha256": "0c4c32cca6aad9de57be6bf3f4f8254427a1083af42e54c8bd07c584f56f28db",
-  "size": 6763482,
-  "notes": "Héros façon figurine, mods et ombres",
+  "version": "1.0.24",
+  "file": "valkyria-1.0.24.zip",
+  "sha256": "cbb58726d48d10febce15eab9099c7a6be572bab7187c94353efc0209bf14850",
+  "size": 6777538,
+  "notes": "La Tour de l'Ombre",
   "history": [
+    {
+      "v": "1.0.24",
+      "date": "Décembre 2026",
+      "title": "La Tour de l'Ombre",
+      "items": [
+        "Nouveau : la Tour de l'Ombre. Le Gardien de la Tour t'attend tout au nord du bourg, devant sa tour noire entourée de cristaux, d'obélisques, de braseros d'ombre et d'un cercle de runes.",
+        "Dans la tour : une grande arène ronde et des vagues de monstres de plus en plus fortes qui foncent toutes sur toi. Un boss toutes les 5 vagues. Choisis le palier (T1 à T8) avant d'entrer ; ton record est gardé pour chaque palier.",
+        "Aucune pièce d'argent, aucun objet, aucune peau dans la tour : seulement des mods, de plus en plus souvent et de plus en plus rares au fil des vagues. L'expérience et la maîtrise restent gagnées. Si tu tombes, la tentative s'arrête sans user ton équipement.",
+        "Les mods ne tombent plus ailleurs : la tour est le seul endroit pour en trouver.",
+        "Le Gardien propose aussi de recycler les mods de ton choix en poussière d'ombre, et de les améliorer avec cette poussière (l'amélioration ne coûte plus d'argent).",
+        "Onglet Skins réorganisé par catégories : Tête, Visage, Corps, Pieds, Capes, Auras, Titres. Tu vois ce que tu portes, ce que tu possèdes et ce qui reste à obtenir.",
+        "La fenêtre de détails d'un objet s'ouvre maintenant au centre de l'écran, à côté de l'inventaire, avec un nouveau style aux couleurs de la rareté."
+      ]
+    },
     {
       "v": "1.0.23",
       "date": "Décembre 2026",
@@ -288,5 +302,5 @@
     "file": "launcher-1.0.8.zip",
     "sha256": "263c0d803779a77b0aa5c451d59e82afce5ffdf2aa0e2d310db0191887aa9a6e"
   },
-  "date": "2026-12-07T19:10:40.380Z"
+  "date": "2026-12-07T19:54:29.592Z"
 }

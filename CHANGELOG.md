@@ -2,6 +2,17 @@
 
 Toutes les nouveautés de Valkyria Pixel, de la plus récente à la plus ancienne.
 
+## 1.0.24 · La Tour de l'Ombre
+*Décembre 2026*
+
+- Nouveau : la Tour de l'Ombre. Le Gardien de la Tour t'attend tout au nord du bourg, devant sa tour noire entourée de cristaux, d'obélisques, de braseros d'ombre et d'un cercle de runes.
+- Dans la tour : une grande arène ronde et des vagues de monstres de plus en plus fortes qui foncent toutes sur toi. Un boss toutes les 5 vagues. Choisis le palier (T1 à T8) avant d'entrer ; ton record est gardé pour chaque palier.
+- Aucune pièce d'argent, aucun objet, aucune peau dans la tour : seulement des mods, de plus en plus souvent et de plus en plus rares au fil des vagues. L'expérience et la maîtrise restent gagnées. Si tu tombes, la tentative s'arrête sans user ton équipement.
+- Les mods ne tombent plus ailleurs : la tour est le seul endroit pour en trouver.
+- Le Gardien propose aussi de recycler les mods de ton choix en poussière d'ombre, et de les améliorer avec cette poussière (l'amélioration ne coûte plus d'argent).
+- Onglet Skins réorganisé par catégories : Tête, Visage, Corps, Pieds, Capes, Auras, Titres. Tu vois ce que tu portes, ce que tu possèdes et ce qui reste à obtenir.
+- La fenêtre de détails d'un objet s'ouvre maintenant au centre de l'écran, à côté de l'inventaire, avec un nouveau style aux couleurs de la rareté.
+
 ## 1.0.23 · Héros façon figurine, mods et ombres
 *Décembre 2026*
 
