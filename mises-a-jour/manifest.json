@@ -1,10 +1,18 @@
 {
-  "version": "1.0.14",
-  "file": "valkyria-1.0.14.zip",
-  "sha256": "970b36bbe40fd31ab0e75d54e82a025f8d62dd5abb23303fd0eba1c85eaa0c68",
-  "size": 6714999,
-  "notes": "Enchantements, durabilité et amis",
+  "version": "1.0.15",
+  "file": "valkyria-1.0.15.zip",
+  "sha256": "14656ccc34aba488da7b6c6782ad56eeb1ee7d425e37224a783696daa8d613e6",
+  "size": 6715195,
+  "notes": "Historique des mises à jour",
   "history": [
+    {
+      "v": "1.0.15",
+      "date": "Décembre 2026",
+      "title": "Historique des mises à jour",
+      "items": [
+        "L'historique des mises à jour de l'écran de sélection a maintenant sa barre de défilement : il ne cache plus les statistiques."
+      ]
+    },
     {
       "v": "1.0.14",
       "date": "Décembre 2026",
@@ -187,5 +195,5 @@
     "file": "launcher-1.0.7.zip",
     "sha256": "d600a5512f1f087d3eb32b809edfc615417b1317476b0d8003ba5ce90d8ebecd"
   },
-  "date": "2026-12-07T15:22:29.553Z"
+  "date": "2026-12-07T15:26:05.627Z"
 }

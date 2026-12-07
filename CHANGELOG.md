@@ -2,6 +2,11 @@
 
 Toutes les nouveautés de Valkyria Pixel, de la plus récente à la plus ancienne.
 
+## 1.0.15 · Historique des mises à jour
+*Décembre 2026*
+
+- L'historique des mises à jour de l'écran de sélection a maintenant sa barre de défilement : il ne cache plus les statistiques.
+
 ## 1.0.14 · Enchantements, durabilité et amis
 *Décembre 2026*
 
