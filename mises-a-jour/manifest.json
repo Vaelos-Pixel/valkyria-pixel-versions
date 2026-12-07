@@ -1,10 +1,26 @@
 {
-  "version": "1.0.12",
-  "file": "valkyria-1.0.12.zip",
-  "sha256": "46bd8f56c53b6d48c01b203b9cff7353bf35d630f3ff676d6e1da9ec8759bca4",
-  "size": 6694250,
-  "notes": "Sauvegarde, coffre et combat",
+  "version": "1.0.13",
+  "file": "valkyria-1.0.13.zip",
+  "sha256": "97dec101cdec1b75f04892efdd654290ae6c08c9c03e66f8427b425a3299ed9b",
+  "size": 6705482,
+  "notes": "Montures, outils et encyclopédie",
   "history": [
+    {
+      "v": "1.0.13",
+      "date": "Décembre 2026",
+      "title": "Montures, outils et encyclopédie",
+      "items": [
+        "Plus aucune attaque quand une fenêtre est ouverte.",
+        "Coffre : glisse un objet sur la case de ton choix (dans le coffre, dans le sac, ou entre les deux).",
+        "Puissance d'attributs affichée sous la puissance d'équipement (2 par point dépensé).",
+        "Les armes ont maintenant des dégâts fixes (20 au T1, 55 au T8, plus avec le forgeron).",
+        "Les outils sont de vrais objets à équiper dans l'inventaire, et se fabriquent au palier voulu chez l'Artisane des outils.",
+        "Sacs de voyage (Artisane des outils) : jusqu'à +200 kg de charge.",
+        "Montures chez le palefrenier, au bourg : 7 montures, chacune porte un poids différent. Touche X pour monter.",
+        "Animation de récolte : le personnage frappe avec son outil et la ressource vole jusqu'à lui.",
+        "Encyclopédie de tous les objets du jeu : touche L ou bouton 📖."
+      ]
+    },
     {
       "v": "1.0.12",
       "date": "Décembre 2026",
@@ -154,5 +170,5 @@
     "file": "launcher-1.0.7.zip",
     "sha256": "d600a5512f1f087d3eb32b809edfc615417b1317476b0d8003ba5ce90d8ebecd"
   },
-  "date": "2026-12-07T00:25:41.128Z"
+  "date": "2026-12-07T14:47:22.228Z"
 }

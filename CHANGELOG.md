@@ -2,6 +2,19 @@
 
 Toutes les nouveautés de Valkyria Pixel, de la plus récente à la plus ancienne.
 
+## 1.0.13 · Montures, outils et encyclopédie
+*Décembre 2026*
+
+- Plus aucune attaque quand une fenêtre est ouverte.
+- Coffre : glisse un objet sur la case de ton choix (dans le coffre, dans le sac, ou entre les deux).
+- Puissance d'attributs affichée sous la puissance d'équipement (2 par point dépensé).
+- Les armes ont maintenant des dégâts fixes (20 au T1, 55 au T8, plus avec le forgeron).
+- Les outils sont de vrais objets à équiper dans l'inventaire, et se fabriquent au palier voulu chez l'Artisane des outils.
+- Sacs de voyage (Artisane des outils) : jusqu'à +200 kg de charge.
+- Montures chez le palefrenier, au bourg : 7 montures, chacune porte un poids différent. Touche X pour monter.
+- Animation de récolte : le personnage frappe avec son outil et la ressource vole jusqu'à lui.
+- Encyclopédie de tous les objets du jeu : touche L ou bouton 📖.
+
 ## 1.0.12 · Sauvegarde, coffre et combat
 *Décembre 2026*
 

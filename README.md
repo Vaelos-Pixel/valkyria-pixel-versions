@@ -23,7 +23,8 @@
 - **Un monde ouvert** de 68 zones autour du bourg : forêts, marais, déserts, montagnes enneigées, du palier T1 au T8.
 - **Donjons** : trois donjons différents tirés au hasard, quatre difficultés, des boss et leurs coffres.
 - **Butin** : quatre raretés, sacs au sol, pièces d'argent, forge de +1 à +10, capes avec passifs.
-- **Métiers** : bûcheron, mineur, cueilleur, dépeceur et pêcheur, avec raffinage chez les artisans du bourg.
+- **Métiers** : bûcheron, mineur, cueilleur, dépeceur et pêcheur, avec outils à équiper et raffinage chez les artisans du bourg.
+- **Montures et sacs** : sept montures qui portent chacune un poids différent, sacs de voyage à fabriquer.
 - **Progression** : niveaux 1 à 500, prestige, maîtrises d'armes et d'équipements.
 - **Économie** : hôtel des ventes, échange d'or entre joueurs, coffres à acheter, système de poids.
 
@@ -40,12 +41,12 @@ Le launcher s'occupe de tout :
 - quand le launcher lui-même a une nouvelle version, une petite bulle apparaît au-dessus du bouton ;
 - le lien **Nouveautés** affiche le détail de chaque version.
 
-## Dernière version : 1.0.10 · Écran de sélection repensé
+## Dernière version : 1.0.13 · Montures, outils et encyclopédie
 
-- Nouvel écran après la connexion : ton personnage en grand, avec décor de Noël animé (neige, aurore boréale, feu de camp, sapin décoré).
-- Tourne ton personnage en glissant ou avec Q / D.
-- Or, argent, niveau, puissance et temps de jeu affichés à droite.
-- L'historique complet des mises à jour est lisible directement sur l'écran de sélection.
+- Montures chez le palefrenier : 7 montures, chacune porte un poids différent (touche X pour monter).
+- Outils à équiper dans l'inventaire, fabriqués au palier voulu, et sacs de voyage pour porter plus.
+- Animation de récolte, dégâts fixes sur les armes, puissance d'attributs.
+- Encyclopédie de tous les objets du jeu (touche L).
 
 Toutes les versions : [historique complet](CHANGELOG.md).
 
