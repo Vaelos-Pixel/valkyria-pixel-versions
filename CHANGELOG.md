@@ -2,6 +2,17 @@
 
 Toutes les nouveautés de Valkyria Pixel, de la plus récente à la plus ancienne.
 
+## 1.0.19 · Grands chiffres, galop et brume
+*Décembre 2026*
+
+- La vie, la mana et les dégâts s'affichent en grand format (×10) partout : l'équilibre du jeu ne change pas, seuls les chiffres sont plus impressionnants.
+- Deux fois plus d'argent à ramasser par terre sur les monstres.
+- Monture : une barre de chargement apparaît quand tu montes. Plus de glissade à cheval. Après 4 secondes sans être attaquée, ta monture passe au galop (+30 % de vitesse).
+- Cadre du personnage, orbes de vie et de mana et barre des sorts et potions redessinés, plus épurés. Le texte d'XP sous le pseudo est retiré (la barre du milieu suffit).
+- Carte de la zone (N) et mini-carte plus stylées.
+- Changement de zone : une brume recouvre l'écran et la caméra avance, puis recule doucement à l'arrivée.
+- Bourg plus aéré : avenues élargies, grande place dégagée, moins d'objets qui gênent le passage.
+
 ## 1.0.18 · Touches, progression et traîneau
 *Décembre 2026*
 

@@ -1,10 +1,24 @@
 {
-  "version": "1.0.18",
-  "file": "valkyria-1.0.18.zip",
-  "sha256": "b8e6fae0143b0798348984b1d1b152ceed69222f6612f8014bd7080777929d54",
-  "size": 6721909,
-  "notes": "Touches, progression et traîneau",
+  "version": "1.0.19",
+  "file": "valkyria-1.0.19.zip",
+  "sha256": "41700a5521b36abc021fec44e9a7e5e12e9280ba28a4ebf1c6ff1930ae1883a4",
+  "size": 6725593,
+  "notes": "Grands chiffres, galop et brume",
   "history": [
+    {
+      "v": "1.0.19",
+      "date": "Décembre 2026",
+      "title": "Grands chiffres, galop et brume",
+      "items": [
+        "La vie, la mana et les dégâts s'affichent en grand format (×10) partout : l'équilibre du jeu ne change pas, seuls les chiffres sont plus impressionnants.",
+        "Deux fois plus d'argent à ramasser par terre sur les monstres.",
+        "Monture : une barre de chargement apparaît quand tu montes. Plus de glissade à cheval. Après 4 secondes sans être attaquée, ta monture passe au galop (+30 % de vitesse).",
+        "Cadre du personnage, orbes de vie et de mana et barre des sorts et potions redessinés, plus épurés. Le texte d'XP sous le pseudo est retiré (la barre du milieu suffit).",
+        "Carte de la zone (N) et mini-carte plus stylées.",
+        "Changement de zone : une brume recouvre l'écran et la caméra avance, puis recule doucement à l'arrivée.",
+        "Bourg plus aéré : avenues élargies, grande place dégagée, moins d'objets qui gênent le passage."
+      ]
+    },
     {
       "v": "1.0.18",
       "date": "Décembre 2026",
@@ -229,5 +243,5 @@
     "file": "launcher-1.0.8.zip",
     "sha256": "263c0d803779a77b0aa5c451d59e82afce5ffdf2aa0e2d310db0191887aa9a6e"
   },
-  "date": "2026-12-07T16:47:51.303Z"
+  "date": "2026-12-07T17:15:13.498Z"
 }
