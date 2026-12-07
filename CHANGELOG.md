@@ -2,6 +2,19 @@
 
 Toutes les nouveautés de Valkyria Pixel, de la plus récente à la plus ancienne.
 
+## 1.0.11 · Corrections de bugs
+*Décembre 2026*
+
+- L'écran ne devient plus noir quand tu changes de personnage en jeu.
+- Les monstres et les boss se tournent maintenant vers toi quand ils attaquent.
+
+## 1.0.10 · Lobby amélioré
+*Décembre 2026*
+
+- Corrections visuelles du lobby : le personnage ne monte plus au ciel.
+- Boutons de rotation et clic-attaque retirés de la sélection.
+- Décor pixel art amélioré avec plus de détails.
+
 ## 1.0.9 · Écran de sélection repensé
 *Décembre 2026*
 

@@ -1,10 +1,29 @@
 {
-  "version": "1.0.10",
-  "file": "valkyria-1.0.10.zip",
-  "sha256": "e577cb76442ae0038d257b36268fd4374b345b4301888d825a6bb71b1631e80b",
-  "size": 6693563,
-  "notes": "Écran de sélection repensé",
+  "version": "1.0.11",
+  "file": "valkyria-1.0.11.zip",
+  "sha256": "218dd062e284b8e1ba8e477e42ceaeb3028194d7ba1e0e81876ad500b82b25b8",
+  "size": 6693754,
+  "notes": "Corrections de bugs",
   "history": [
+    {
+      "v": "1.0.11",
+      "date": "Décembre 2026",
+      "title": "Corrections de bugs",
+      "items": [
+        "L'écran ne devient plus noir quand tu changes de personnage en jeu.",
+        "Les monstres et les boss se tournent maintenant vers toi quand ils attaquent."
+      ]
+    },
+    {
+      "v": "1.0.10",
+      "date": "Décembre 2026",
+      "title": "Lobby amélioré",
+      "items": [
+        "Corrections visuelles du lobby : le personnage ne monte plus au ciel.",
+        "Boutons de rotation et clic-attaque retirés de la sélection.",
+        "Décor pixel art amélioré avec plus de détails."
+      ]
+    },
     {
       "v": "1.0.9",
       "date": "Décembre 2026",
@@ -123,7 +142,7 @@
   "launcher": {
     "version": "1.0.6",
     "file": "launcher-1.0.6.zip",
-    "sha256": "d48635200d466985e401adcea15778dd9c2731bf6d788fb41072a61bc8d841cc"
+    "sha256": "70bee6e8f83c3ee0b1e4ca4d8dd8cd8c1695053baded170a858c88fe789c1bee"
   },
-  "date": "2026-12-06T23:28:24.792Z"
+  "date": "2026-12-07T00:11:21.024Z"
 }
