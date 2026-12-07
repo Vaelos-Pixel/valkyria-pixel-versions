@@ -1,10 +1,21 @@
 {
-  "version": "1.0.19",
-  "file": "valkyria-1.0.19.zip",
-  "sha256": "41700a5521b36abc021fec44e9a7e5e12e9280ba28a4ebf1c6ff1930ae1883a4",
-  "size": 6725593,
-  "notes": "Grands chiffres, galop et brume",
+  "version": "1.0.20",
+  "file": "valkyria-1.0.20.zip",
+  "sha256": "7cc51b619b12dfcd0ae881b730459ead2d614b57607ab9d5b878e7af3b5371f7",
+  "size": 6732949,
+  "notes": "PNJ et monstres en 3D",
   "history": [
+    {
+      "v": "1.0.20",
+      "date": "Décembre 2026",
+      "title": "PNJ et monstres en 3D",
+      "items": [
+        "Les PNJ et les 36 monstres passent en 3D, dans le même style que ton personnage.",
+        "Chaque PNJ a son plan de travail devant lui (enclume, four, établi, métier à tisser, étal, comptoir…) et un panneau à côté de sa maison.",
+        "Chat épuré : onglets Tout, Joueurs et Système, les anciens messages s'effacent et réapparaissent au survol.",
+        "Mini-carte ronde, centrée sur toi, avec le nom de la zone en dessous."
+      ]
+    },
     {
       "v": "1.0.19",
       "date": "Décembre 2026",
@@ -243,5 +254,5 @@
     "file": "launcher-1.0.8.zip",
     "sha256": "263c0d803779a77b0aa5c451d59e82afce5ffdf2aa0e2d310db0191887aa9a6e"
   },
-  "date": "2026-12-07T17:15:13.498Z"
+  "date": "2026-12-07T17:48:22.815Z"
 }

@@ -2,6 +2,14 @@
 
 Toutes les nouveautés de Valkyria Pixel, de la plus récente à la plus ancienne.
 
+## 1.0.20 · PNJ et monstres en 3D
+*Décembre 2026*
+
+- Les PNJ et les 36 monstres passent en 3D, dans le même style que ton personnage.
+- Chaque PNJ a son plan de travail devant lui (enclume, four, établi, métier à tisser, étal, comptoir…) et un panneau à côté de sa maison.
+- Chat épuré : onglets Tout, Joueurs et Système, les anciens messages s'effacent et réapparaissent au survol.
+- Mini-carte ronde, centrée sur toi, avec le nom de la zone en dessous.
+
 ## 1.0.19 · Grands chiffres, galop et brume
 *Décembre 2026*
 
