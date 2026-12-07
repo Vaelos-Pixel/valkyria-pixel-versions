@@ -1,10 +1,19 @@
 {
-  "version": "1.0.26",
-  "file": "valkyria-1.0.26.zip",
-  "sha256": "406605b19996a96a7ee4b24712ed53133a84bba765aad85334af28a973c0991f",
-  "size": 6788600,
-  "notes": "Le bourg des artisans",
+  "version": "1.0.27",
+  "file": "valkyria-1.0.27.zip",
+  "sha256": "8356dff23d3d4aeb1e1f33619f0480ae3625eb03738aa8143ecb864a4f21ddf5",
+  "size": 6789368,
+  "notes": "Nouvelles montures",
   "history": [
+    {
+      "v": "1.0.27",
+      "date": "Décembre 2026",
+      "title": "Nouvelles montures",
+      "items": [
+        "Les montures sont remplacées par celles de ton image : autruche des dunes, cheval de selle, loup des neiges, tigre de sable et mammouth laineux, toutes équipées de selle, sacoches et couverture roulée, avec plastron de métal pour le cheval, le loup et le tigre.",
+        "Le bœuf de trait et le cheval cuirassé ne sont plus en vente ; ceux que tu possèdes déjà restent utilisables."
+      ]
+    },
     {
       "v": "1.0.26",
       "date": "Décembre 2026",
@@ -329,5 +338,5 @@
     "file": "launcher-1.0.8.zip",
     "sha256": "263c0d803779a77b0aa5c451d59e82afce5ffdf2aa0e2d310db0191887aa9a6e"
   },
-  "date": "2026-12-07T22:45:10.158Z"
+  "date": "2026-12-07T22:49:46.014Z"
 }

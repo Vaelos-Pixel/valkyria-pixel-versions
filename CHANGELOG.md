@@ -2,6 +2,12 @@
 
 Toutes les nouveautés de Valkyria Pixel, de la plus récente à la plus ancienne.
 
+## 1.0.27 · Nouvelles montures
+*Décembre 2026*
+
+- Les montures sont remplacées par celles de ton image : autruche des dunes, cheval de selle, loup des neiges, tigre de sable et mammouth laineux, toutes équipées de selle, sacoches et couverture roulée, avec plastron de métal pour le cheval, le loup et le tigre.
+- Le bœuf de trait et le cheval cuirassé ne sont plus en vente ; ceux que tu possèdes déjà restent utilisables.
+
 ## 1.0.26 · Le bourg des artisans
 *Décembre 2026*
 
