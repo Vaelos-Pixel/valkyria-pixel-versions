@@ -1,10 +1,20 @@
 {
-  "version": "1.0.16",
-  "file": "valkyria-1.0.16.zip",
-  "sha256": "6e56a01f93074e94f2fa9286aa701692e4257597330e6f7760f2e9cadb73ce71",
-  "size": 6716910,
-  "notes": "Six emplacements de personnages",
+  "version": "1.0.17",
+  "file": "valkyria-1.0.17.zip",
+  "sha256": "bad51503bae26b28a53f21cc0c696f611a2edd4cb03ac59e104582f6505f8b24",
+  "size": 6717174,
+  "notes": "Connexion dans le launcher",
   "history": [
+    {
+      "v": "1.0.17",
+      "date": "Décembre 2026",
+      "title": "Connexion dans le launcher",
+      "items": [
+        "Le jeu n'affiche plus jamais son écran de connexion quand tu le lances depuis le launcher : il reprend ton compte directement.",
+        "Launcher 1.0.8 : connexion, création de compte et déconnexion se font dans le launcher, avec une nouvelle fenêtre de connexion.",
+        "Sur l'écran de sélection, le bouton « Retour au launcher » ferme le jeu sans te déconnecter."
+      ]
+    },
     {
       "v": "1.0.16",
       "date": "Décembre 2026",
@@ -200,9 +210,9 @@
     }
   ],
   "launcher": {
-    "version": "1.0.7",
-    "file": "launcher-1.0.7.zip",
-    "sha256": "d600a5512f1f087d3eb32b809edfc615417b1317476b0d8003ba5ce90d8ebecd"
+    "version": "1.0.8",
+    "file": "launcher-1.0.8.zip",
+    "sha256": "263c0d803779a77b0aa5c451d59e82afce5ffdf2aa0e2d310db0191887aa9a6e"
   },
-  "date": "2026-12-07T15:56:33.131Z"
+  "date": "2026-12-07T16:26:06.375Z"
 }

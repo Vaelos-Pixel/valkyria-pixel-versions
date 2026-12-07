@@ -2,6 +2,13 @@
 
 Toutes les nouveautés de Valkyria Pixel, de la plus récente à la plus ancienne.
 
+## 1.0.17 · Connexion dans le launcher
+*Décembre 2026*
+
+- Le jeu n'affiche plus jamais son écran de connexion quand tu le lances depuis le launcher : il reprend ton compte directement.
+- Launcher 1.0.8 : connexion, création de compte et déconnexion se font dans le launcher, avec une nouvelle fenêtre de connexion.
+- Sur l'écran de sélection, le bouton « Retour au launcher » ferme le jeu sans te déconnecter.
+
 ## 1.0.16 · Six emplacements de personnages
 *Décembre 2026*
 
