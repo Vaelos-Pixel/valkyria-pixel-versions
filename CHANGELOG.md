@@ -2,6 +2,11 @@
 
 Toutes les nouveautés de Valkyria Pixel, de la plus récente à la plus ancienne.
 
+## 1.0.28 · Montures dessinées
+*Décembre 2026*
+
+- Les montures du jeu reprennent exactement les dessins de ton image : cheval, loup des neiges, mammouth laineux, tigre de sable et autruche, avec leur selle, leurs sacoches et leur couverture roulée. Elles se retournent selon ta direction (profil, face, dos quand le dessin existe).
+
 ## 1.0.27 · Nouvelles montures
 *Décembre 2026*
 

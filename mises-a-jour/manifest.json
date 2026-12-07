@@ -1,10 +1,18 @@
 {
-  "version": "1.0.27",
-  "file": "valkyria-1.0.27.zip",
-  "sha256": "8356dff23d3d4aeb1e1f33619f0480ae3625eb03738aa8143ecb864a4f21ddf5",
-  "size": 6789368,
-  "notes": "Nouvelles montures",
+  "version": "1.0.28",
+  "file": "valkyria-1.0.28.zip",
+  "sha256": "8958cb62bb470cc0fa25ccf5088ab0e6efa1847e8f76a6bb5cccb654175ba8d8",
+  "size": 7553500,
+  "notes": "Montures dessinées",
   "history": [
+    {
+      "v": "1.0.28",
+      "date": "Décembre 2026",
+      "title": "Montures dessinées",
+      "items": [
+        "Les montures du jeu reprennent exactement les dessins de ton image : cheval, loup des neiges, mammouth laineux, tigre de sable et autruche, avec leur selle, leurs sacoches et leur couverture roulée. Elles se retournent selon ta direction (profil, face, dos quand le dessin existe)."
+      ]
+    },
     {
       "v": "1.0.27",
       "date": "Décembre 2026",
@@ -338,5 +346,5 @@
     "file": "launcher-1.0.8.zip",
     "sha256": "263c0d803779a77b0aa5c451d59e82afce5ffdf2aa0e2d310db0191887aa9a6e"
   },
-  "date": "2026-12-07T22:49:46.014Z"
+  "date": "2026-12-07T22:55:50.061Z"
 }
