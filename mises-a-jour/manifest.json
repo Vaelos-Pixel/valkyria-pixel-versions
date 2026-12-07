@@ -1,10 +1,23 @@
 {
-  "version": "1.0.22",
-  "file": "valkyria-1.0.22.zip",
-  "sha256": "d979aa567b683cce92e7e1e85da0bb26c4afc1eb006a9efdc83332fd0d83bd22",
-  "size": 6753080,
-  "notes": "Un décor plus beau",
+  "version": "1.0.23",
+  "file": "valkyria-1.0.23.zip",
+  "sha256": "0c4c32cca6aad9de57be6bf3f4f8254427a1083af42e54c8bd07c584f56f28db",
+  "size": 6763482,
+  "notes": "Héros façon figurine, mods et ombres",
   "history": [
+    {
+      "v": "1.0.23",
+      "date": "Décembre 2026",
+      "title": "Héros façon figurine, mods et ombres",
+      "items": [
+        "Nouvelles proportions des personnages, inspirées des figurines RPG : tête un peu plus grosse, corps à taille réelle, épaulières, brassards, gants et bottes plus massifs. Les armes sont bien plus grandes en main (épées, haches, bâtons, arcs).",
+        "Équipement : clic droit pour retirer (ou équiper depuis le sac), clic gauche pour ouvrir la fenêtre de détails de l'objet.",
+        "Nouveau : les mods d'équipement. Chaque arme a 4 emplacements, le torse 3 et les autres pièces 2. Chaque mod coûte de la capacité ; la capacité grandit avec le palier et l'enchantement de l'objet.",
+        "14 mods (dégâts, vitesse d'attaque, critiques, recharge, vie, défense, mana, régénération), du commun au légendaire. Monte-les du rang 0 au rang 5 avec de l'argent. Ils tombent des monstres, bien plus souvent des élites et des boss.",
+        "Onglet Skins : chaque tenue et chaque cape s'affiche maintenant en 3D sur ton personnage (les capes de dos).",
+        "Ombres améliorées : ombres portées douces des bâtiments, des arbres, des lampadaires et des décors, ombres plus douces sous les personnages, relief plus marqué sur les héros."
+      ]
+    },
     {
       "v": "1.0.22",
       "date": "Décembre 2026",
@@ -275,5 +288,5 @@
     "file": "launcher-1.0.8.zip",
     "sha256": "263c0d803779a77b0aa5c451d59e82afce5ffdf2aa0e2d310db0191887aa9a6e"
   },
-  "date": "2026-12-07T18:39:55.023Z"
+  "date": "2026-12-07T19:10:40.380Z"
 }

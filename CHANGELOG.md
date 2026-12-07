@@ -2,6 +2,16 @@
 
 Toutes les nouveautés de Valkyria Pixel, de la plus récente à la plus ancienne.
 
+## 1.0.23 · Héros façon figurine, mods et ombres
+*Décembre 2026*
+
+- Nouvelles proportions des personnages, inspirées des figurines RPG : tête un peu plus grosse, corps à taille réelle, épaulières, brassards, gants et bottes plus massifs. Les armes sont bien plus grandes en main (épées, haches, bâtons, arcs).
+- Équipement : clic droit pour retirer (ou équiper depuis le sac), clic gauche pour ouvrir la fenêtre de détails de l'objet.
+- Nouveau : les mods d'équipement. Chaque arme a 4 emplacements, le torse 3 et les autres pièces 2. Chaque mod coûte de la capacité ; la capacité grandit avec le palier et l'enchantement de l'objet.
+- 14 mods (dégâts, vitesse d'attaque, critiques, recharge, vie, défense, mana, régénération), du commun au légendaire. Monte-les du rang 0 au rang 5 avec de l'argent. Ils tombent des monstres, bien plus souvent des élites et des boss.
+- Onglet Skins : chaque tenue et chaque cape s'affiche maintenant en 3D sur ton personnage (les capes de dos).
+- Ombres améliorées : ombres portées douces des bâtiments, des arbres, des lampadaires et des décors, ombres plus douces sous les personnages, relief plus marqué sur les héros.
+
 ## 1.0.22 · Un décor plus beau
 *Décembre 2026*
 
