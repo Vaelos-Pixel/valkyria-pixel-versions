@@ -2,6 +2,13 @@
 
 Toutes les nouveautés de Valkyria Pixel, de la plus récente à la plus ancienne.
 
+## 1.0.12 · Sauvegarde, coffre et combat
+*Décembre 2026*
+
+- La progression se sauvegarde correctement quand le jeu se ferme.
+- Tu peux glisser-déposer les objets entre ton sac et le coffre.
+- Tu peux attaquer même quand une fenêtre est ouverte (clic sur une case vide ou sur le fond).
+
 ## 1.0.11 · Corrections de bugs
 *Décembre 2026*
 

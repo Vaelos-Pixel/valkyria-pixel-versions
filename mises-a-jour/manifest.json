@@ -1,10 +1,20 @@
 {
-  "version": "1.0.11",
-  "file": "valkyria-1.0.11.zip",
-  "sha256": "218dd062e284b8e1ba8e477e42ceaeb3028194d7ba1e0e81876ad500b82b25b8",
-  "size": 6693754,
-  "notes": "Corrections de bugs",
+  "version": "1.0.12",
+  "file": "valkyria-1.0.12.zip",
+  "sha256": "46bd8f56c53b6d48c01b203b9cff7353bf35d630f3ff676d6e1da9ec8759bca4",
+  "size": 6694250,
+  "notes": "Sauvegarde, coffre et combat",
   "history": [
+    {
+      "v": "1.0.12",
+      "date": "Décembre 2026",
+      "title": "Sauvegarde, coffre et combat",
+      "items": [
+        "La progression se sauvegarde correctement quand le jeu se ferme.",
+        "Tu peux glisser-déposer les objets entre ton sac et le coffre.",
+        "Tu peux attaquer même quand une fenêtre est ouverte (clic sur une case vide ou sur le fond)."
+      ]
+    },
     {
       "v": "1.0.11",
       "date": "Décembre 2026",
@@ -140,9 +150,9 @@
     }
   ],
   "launcher": {
-    "version": "1.0.6",
-    "file": "launcher-1.0.6.zip",
-    "sha256": "70bee6e8f83c3ee0b1e4ca4d8dd8cd8c1695053baded170a858c88fe789c1bee"
+    "version": "1.0.7",
+    "file": "launcher-1.0.7.zip",
+    "sha256": "d600a5512f1f087d3eb32b809edfc615417b1317476b0d8003ba5ce90d8ebecd"
   },
-  "date": "2026-12-07T00:11:21.024Z"
+  "date": "2026-12-07T00:25:41.128Z"
 }
