@@ -1,10 +1,19 @@
 {
-  "version": "1.0.15",
-  "file": "valkyria-1.0.15.zip",
-  "sha256": "14656ccc34aba488da7b6c6782ad56eeb1ee7d425e37224a783696daa8d613e6",
-  "size": 6715195,
-  "notes": "Historique des mises à jour",
+  "version": "1.0.16",
+  "file": "valkyria-1.0.16.zip",
+  "sha256": "6e56a01f93074e94f2fa9286aa701692e4257597330e6f7760f2e9cadb73ce71",
+  "size": 6716910,
+  "notes": "Six emplacements de personnages",
   "history": [
+    {
+      "v": "1.0.16",
+      "date": "Décembre 2026",
+      "title": "Six emplacements de personnages",
+      "items": [
+        "6 emplacements de personnages : 3 libres, et 3 à débloquer avec de l'argent du jeu (100 000, 300 000 puis 750 000), payé par le personnage sélectionné.",
+        "Dans le launcher, « Déconnexion » sur l'écran de sélection ramène au launcher, et tu restes connecté à ton compte."
+      ]
+    },
     {
       "v": "1.0.15",
       "date": "Décembre 2026",
@@ -195,5 +204,5 @@
     "file": "launcher-1.0.7.zip",
     "sha256": "d600a5512f1f087d3eb32b809edfc615417b1317476b0d8003ba5ce90d8ebecd"
   },
-  "date": "2026-12-07T15:26:05.627Z"
+  "date": "2026-12-07T15:56:33.131Z"
 }

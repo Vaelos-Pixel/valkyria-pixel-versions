@@ -2,6 +2,12 @@
 
 Toutes les nouveautés de Valkyria Pixel, de la plus récente à la plus ancienne.
 
+## 1.0.16 · Six emplacements de personnages
+*Décembre 2026*
+
+- 6 emplacements de personnages : 3 libres, et 3 à débloquer avec de l'argent du jeu (100 000, 300 000 puis 750 000), payé par le personnage sélectionné.
+- Dans le launcher, « Déconnexion » sur l'écran de sélection ramène au launcher, et tu restes connecté à ton compte.
+
 ## 1.0.15 · Historique des mises à jour
 *Décembre 2026*
 
