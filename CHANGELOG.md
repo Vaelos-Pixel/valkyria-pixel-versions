@@ -2,6 +2,11 @@
 
 Toutes les nouveautés de Valkyria Pixel, de la plus récente à la plus ancienne.
 
+## 1.0.21 · Héros au style chibi
+*Décembre 2026*
+
+- Nouveau style des personnages : grosse tête, corps plus court, toujours en pixels 3D. Ça s'applique à ton héros, aux autres joueurs, aux PNJ et aux monstres humanoïdes.
+
 ## 1.0.20 · PNJ et monstres en 3D
 *Décembre 2026*
 

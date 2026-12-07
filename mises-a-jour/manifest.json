@@ -1,10 +1,18 @@
 {
-  "version": "1.0.20",
-  "file": "valkyria-1.0.20.zip",
-  "sha256": "7cc51b619b12dfcd0ae881b730459ead2d614b57607ab9d5b878e7af3b5371f7",
-  "size": 6732949,
-  "notes": "PNJ et monstres en 3D",
+  "version": "1.0.21",
+  "file": "valkyria-1.0.21.zip",
+  "sha256": "b9a040ea9fb1ae6805dfe40d93f616e468bd84cbdb8117e784c746f5f25c1e3c",
+  "size": 6733225,
+  "notes": "Héros au style chibi",
   "history": [
+    {
+      "v": "1.0.21",
+      "date": "Décembre 2026",
+      "title": "Héros au style chibi",
+      "items": [
+        "Nouveau style des personnages : grosse tête, corps plus court, toujours en pixels 3D. Ça s'applique à ton héros, aux autres joueurs, aux PNJ et aux monstres humanoïdes."
+      ]
+    },
     {
       "v": "1.0.20",
       "date": "Décembre 2026",
@@ -254,5 +262,5 @@
     "file": "launcher-1.0.8.zip",
     "sha256": "263c0d803779a77b0aa5c451d59e82afce5ffdf2aa0e2d310db0191887aa9a6e"
   },
-  "date": "2026-12-07T17:48:22.815Z"
+  "date": "2026-12-07T18:26:44.276Z"
 }
