@@ -2,6 +2,18 @@
 
 Toutes les nouveautés de Valkyria Pixel, de la plus récente à la plus ancienne.
 
+## 1.0.25 · Nouveau bourg, ailes et chapeaux
+*Décembre 2026*
+
+- Le bourg est entièrement réorganisé, sur le modèle des grandes villes de MMO : une grande place au centre, quatre avenues droites, un boulevard qui fait le tour de la place et une rue le long des remparts. Toutes les rues sont dégagées : plus d'arbres ni de décors au milieu du passage.
+- Chaque quartier a son rôle : commerce et coffre au nord-ouest, fonderie, téléporteur, Prestige et Tour de l'Ombre au nord-est, forge et écurie au sud-ouest, auberge, tannerie et poissonnerie au sud-est. Les lampadaires sont moins nombreux et on passe au travers.
+- Déplacements plus fluides : la caméra suit ton personnage en douceur et l'image suit maintenant la fréquence de ton écran (nouveau réglage « Écran » des FPS, conseillé, par défaut). La mini-carte est redessinée à chaque image et ton personnage y est une flèche dorée bien visible qui indique ta direction.
+- Nouveaux skins dans la boutique (H) : 6 chapeaux (enchanteur, tricorne, chapeau à plume, couronne, cornes de démon, auréole), 3 masques et 6 paires d'ailes (ange, ombre, phénix, démon, dragon, fée). Nouvelle catégorie « Ailes » dans l'onglet Skins.
+- Inventaire : un petit œil sur les cases Tête, Torse et Pieds permet de cacher l'apparence du casque, de la robe ou des bottes. Les statistiques de la pièce restent actives.
+- Nouvel onglet Mods dans l'inventaire : toute ta collection de mods, triée par rareté, avec des filtres (arme, armure, libres, installés), ta poussière d'ombre et l'amélioration directe.
+- Attaque au bâton plus réaliste : le bras se tend vers la cible et le bâton s'incline pour lancer le sort, sans tourner sur lui-même.
+- Tour de l'Ombre plus détaillée : torches violettes, cristaux et bannières de l'ombre sur les murs, bougies et cristaux autour de l'arène.
+
 ## 1.0.24 · La Tour de l'Ombre
 *Décembre 2026*
 

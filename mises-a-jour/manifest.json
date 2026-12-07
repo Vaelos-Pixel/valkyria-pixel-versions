@@ -1,10 +1,25 @@
 {
-  "version": "1.0.24",
-  "file": "valkyria-1.0.24.zip",
-  "sha256": "cbb58726d48d10febce15eab9099c7a6be572bab7187c94353efc0209bf14850",
-  "size": 6777538,
-  "notes": "La Tour de l'Ombre",
+  "version": "1.0.25",
+  "file": "valkyria-1.0.25.zip",
+  "sha256": "c89a5f0f5aab1065d7f9a0aaa32dd0bdc48cc3a8772a291924d2e8a57414cdc7",
+  "size": 6783126,
+  "notes": "Nouveau bourg, ailes et chapeaux",
   "history": [
+    {
+      "v": "1.0.25",
+      "date": "Décembre 2026",
+      "title": "Nouveau bourg, ailes et chapeaux",
+      "items": [
+        "Le bourg est entièrement réorganisé, sur le modèle des grandes villes de MMO : une grande place au centre, quatre avenues droites, un boulevard qui fait le tour de la place et une rue le long des remparts. Toutes les rues sont dégagées : plus d'arbres ni de décors au milieu du passage.",
+        "Chaque quartier a son rôle : commerce et coffre au nord-ouest, fonderie, téléporteur, Prestige et Tour de l'Ombre au nord-est, forge et écurie au sud-ouest, auberge, tannerie et poissonnerie au sud-est. Les lampadaires sont moins nombreux et on passe au travers.",
+        "Déplacements plus fluides : la caméra suit ton personnage en douceur et l'image suit maintenant la fréquence de ton écran (nouveau réglage « Écran » des FPS, conseillé, par défaut). La mini-carte est redessinée à chaque image et ton personnage y est une flèche dorée bien visible qui indique ta direction.",
+        "Nouveaux skins dans la boutique (H) : 6 chapeaux (enchanteur, tricorne, chapeau à plume, couronne, cornes de démon, auréole), 3 masques et 6 paires d'ailes (ange, ombre, phénix, démon, dragon, fée). Nouvelle catégorie « Ailes » dans l'onglet Skins.",
+        "Inventaire : un petit œil sur les cases Tête, Torse et Pieds permet de cacher l'apparence du casque, de la robe ou des bottes. Les statistiques de la pièce restent actives.",
+        "Nouvel onglet Mods dans l'inventaire : toute ta collection de mods, triée par rareté, avec des filtres (arme, armure, libres, installés), ta poussière d'ombre et l'amélioration directe.",
+        "Attaque au bâton plus réaliste : le bras se tend vers la cible et le bâton s'incline pour lancer le sort, sans tourner sur lui-même.",
+        "Tour de l'Ombre plus détaillée : torches violettes, cristaux et bannières de l'ombre sur les murs, bougies et cristaux autour de l'arène."
+      ]
+    },
     {
       "v": "1.0.24",
       "date": "Décembre 2026",
@@ -302,5 +317,5 @@
     "file": "launcher-1.0.8.zip",
     "sha256": "263c0d803779a77b0aa5c451d59e82afce5ffdf2aa0e2d310db0191887aa9a6e"
   },
-  "date": "2026-12-07T19:54:29.592Z"
+  "date": "2026-12-07T20:30:56.035Z"
 }
