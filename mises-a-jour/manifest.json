@@ -1,10 +1,25 @@
 {
-  "version": "1.0.17",
-  "file": "valkyria-1.0.17.zip",
-  "sha256": "bad51503bae26b28a53f21cc0c696f611a2edd4cb03ac59e104582f6505f8b24",
-  "size": 6717174,
-  "notes": "Connexion dans le launcher",
+  "version": "1.0.18",
+  "file": "valkyria-1.0.18.zip",
+  "sha256": "b8e6fae0143b0798348984b1d1b152ceed69222f6612f8014bd7080777929d54",
+  "size": 6721909,
+  "notes": "Touches, progression et traîneau",
   "history": [
+    {
+      "v": "1.0.18",
+      "date": "Décembre 2026",
+      "title": "Touches, progression et traîneau",
+      "items": [
+        "Depuis le launcher, le jeu ne montre plus du tout l'écran de connexion au démarrage.",
+        "Glissade à cheval : la glissade marche aussi avec une monture équipée (ruée au galop).",
+        "Paramètres plus clairs avec des onglets, ouverts avec Échap, et un onglet Touches pour choisir toutes tes touches.",
+        "Inventaire plus compact et plus lisible, avec un onglet Stats. Liste d'amis restylée.",
+        "Progression : chaque tier rend les monstres et les armes 30 % plus forts, et les enchantements augmentent les dégâts d'arme. Un message « Progrès » montre ce que tu gagnes en t'équipant.",
+        "Butin : les monstres donnent surtout des objets du tier en dessous, les élites du tier de la zone.",
+        "2 emplacements de personnages gratuits, les suivants à 50 000, 150 000, 400 000 et 900 000 argent.",
+        "Un traîneau du Père Noël survole la montagne sur l'écran de sélection."
+      ]
+    },
     {
       "v": "1.0.17",
       "date": "Décembre 2026",
@@ -214,5 +229,5 @@
     "file": "launcher-1.0.8.zip",
     "sha256": "263c0d803779a77b0aa5c451d59e82afce5ffdf2aa0e2d310db0191887aa9a6e"
   },
-  "date": "2026-12-07T16:26:06.375Z"
+  "date": "2026-12-07T16:47:51.303Z"
 }

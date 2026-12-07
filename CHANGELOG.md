@@ -2,6 +2,18 @@
 
 Toutes les nouveautés de Valkyria Pixel, de la plus récente à la plus ancienne.
 
+## 1.0.18 · Touches, progression et traîneau
+*Décembre 2026*
+
+- Depuis le launcher, le jeu ne montre plus du tout l'écran de connexion au démarrage.
+- Glissade à cheval : la glissade marche aussi avec une monture équipée (ruée au galop).
+- Paramètres plus clairs avec des onglets, ouverts avec Échap, et un onglet Touches pour choisir toutes tes touches.
+- Inventaire plus compact et plus lisible, avec un onglet Stats. Liste d'amis restylée.
+- Progression : chaque tier rend les monstres et les armes 30 % plus forts, et les enchantements augmentent les dégâts d'arme. Un message « Progrès » montre ce que tu gagnes en t'équipant.
+- Butin : les monstres donnent surtout des objets du tier en dessous, les élites du tier de la zone.
+- 2 emplacements de personnages gratuits, les suivants à 50 000, 150 000, 400 000 et 900 000 argent.
+- Un traîneau du Père Noël survole la montagne sur l'écran de sélection.
+
 ## 1.0.17 · Connexion dans le launcher
 *Décembre 2026*
 
