@@ -1,10 +1,19 @@
 {
-  "version": "1.0.32",
-  "file": "valkyria-1.0.32.zip",
-  "sha256": "a788279800269088145b5ab9fdf23018c9b70ceedf25e37f8362bc6a855ce1fc",
-  "size": 10816841,
-  "notes": "Ton image devient le bourg",
+  "version": "1.0.33",
+  "file": "valkyria-1.0.33.zip",
+  "sha256": "0b23171fbf0d1ff342d29235068a533954b1453d28fa49bdf70e7ee8eb373bd2",
+  "size": 8786916,
+  "notes": "Bourg en pixel art",
   "history": [
+    {
+      "v": "1.0.33",
+      "date": "Décembre 2026",
+      "title": "Bourg en pixel art",
+      "items": [
+        "Le bourg reprend ta nouvelle image sans personnages ni animaux, transformée en vrai pixel art : des pixels nets de la même taille que ceux de ton héros, avec une palette réduite.",
+        "Rues vides : seuls les vrais PNJ du jeu sont là, chacun à sa place. Le sapin de Noël est au centre de la place."
+      ]
+    },
     {
       "v": "1.0.32",
       "date": "Décembre 2026",
