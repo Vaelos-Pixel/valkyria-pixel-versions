@@ -1,10 +1,22 @@
 {
-  "version": "1.0.36",
-  "file": "valkyria-1.0.36.zip",
-  "sha256": "b8c05759ace7026baf7654ea39e1219e92b01a57fd1087a85bb1bf7d53f9a1b9",
-  "size": 6791375,
-  "notes": "Nouveau bourg",
+  "version": "1.0.37",
+  "file": "valkyria-1.0.37.zip",
+  "sha256": "4806656ca135b182e8a26c5cd71e42e1e3ef7dbde81408e1179283990edff2f9",
+  "size": 6793476,
+  "notes": "Bourg peaufiné",
   "history": [
+    {
+      "v": "1.0.37",
+      "date": "Décembre 2026",
+      "title": "Bourg peaufiné",
+      "items": [
+        "La neige revient sur le bourg pour l'esprit de Noël, et le grand sapin de la place est bien plus massif (sans le texte « Joyeux Noël »).",
+        "Château dégagé des tours inutiles, Gardienne du Prestige au milieu de la cour, tour de l'horloge retirée.",
+        "Trois mannequins d'entraînement que tu peux attaquer pour tester tes dégâts.",
+        "Un pont de bois sur la douve à chaque sortie, sans colonnes ni panneau de nom.",
+        "Tour de l'Ombre redessinée, plus fine et élancée, et établis des artisans plus soignés."
+      ]
+    },
     {
       "v": "1.0.36",
       "date": "Décembre 2026",
