@@ -1,10 +1,20 @@
 {
-  "version": "1.0.35",
-  "file": "valkyria-1.0.35.zip",
-  "sha256": "0a639a9cb914b9af2f143ad0126b7a4ac911a701353f0e3a80e123a3e7d7516e",
-  "size": 6791830,
-  "notes": "Bourg agrandi",
+  "version": "1.0.36",
+  "file": "valkyria-1.0.36.zip",
+  "sha256": "b8c05759ace7026baf7654ea39e1219e92b01a57fd1087a85bb1bf7d53f9a1b9",
+  "size": 6791375,
+  "notes": "Nouveau bourg",
   "history": [
+    {
+      "v": "1.0.36",
+      "date": "Décembre 2026",
+      "title": "Nouveau bourg",
+      "items": [
+        "Le bourg est entièrement redessiné : deux grandes avenues mènent aux quatre portes, un boulevard fait le tour des quartiers et le grand sapin trône au centre de la place, toute l'année.",
+        "Nord-ouest : château et cour d'honneur, banque, tour de l'horloge et terrain d'entraînement. Nord-est : auberge, hôtel des ventes, marché et tisserande.",
+        "Sud-ouest : étang et poissonnerie, Tour de l'Ombre et téléporteur, écurie. Sud-est : forge, fonderie, atelier, menuiserie, tannerie et verger."
+      ]
+    },
     {
       "v": "1.0.35",
       "date": "Décembre 2026",
