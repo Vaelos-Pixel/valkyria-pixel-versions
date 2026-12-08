@@ -1,10 +1,20 @@
 {
-  "version": "1.0.31",
-  "file": "valkyria-1.0.31.zip",
-  "sha256": "75f83c8a3403f732d7fc2c26d87299c7ef749f03ff46f3e6e59b174ddcbd00e2",
-  "size": 6790780,
-  "notes": "Le bourg comme sur ton plan",
+  "version": "1.0.32",
+  "file": "valkyria-1.0.32.zip",
+  "sha256": "a788279800269088145b5ab9fdf23018c9b70ceedf25e37f8362bc6a855ce1fc",
+  "size": 10816841,
+  "notes": "Ton image devient le bourg",
   "history": [
+    {
+      "v": "1.0.32",
+      "date": "Décembre 2026",
+      "title": "Ton image devient le bourg",
+      "items": [
+        "Le bourg est maintenant ton image elle-même, agrandie quatre fois et rendue nette : château, écurie, marché, Tour de l'Ombre, forge, scierie, remparts et douve sont exactement comme sur ton dessin.",
+        "On se promène sur les rues et les places ; les bâtiments, les remparts et l'eau bloquent le passage. Chaque PNJ se tient à son endroit (forgeron à la forge, palefrenier à l'écurie, gardien devant la Tour…), et les quatre portes mènent aux zones voisines.",
+        "Le sapin de Noël se dresse au centre, à la place de la fontaine."
+      ]
+    },
     {
       "v": "1.0.31",
       "date": "Décembre 2026",
