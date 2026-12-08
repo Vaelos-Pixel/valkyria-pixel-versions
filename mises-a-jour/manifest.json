@@ -1,10 +1,20 @@
 {
-  "version": "1.0.29",
-  "file": "valkyria-1.0.29.zip",
-  "sha256": "645cb8d3d4699b7cce6c9c438fcb1436413b089f7408ec6ff096b522271a3e75",
-  "size": 6790014,
-  "notes": "Montures en 3D",
+  "version": "1.0.30",
+  "file": "valkyria-1.0.30.zip",
+  "sha256": "0fade8e453b9be136781826809e0560dde3e3f306ba26f7e85dccfc24b167040",
+  "size": 6790118,
+  "notes": "Nouveau bourg",
   "history": [
+    {
+      "v": "1.0.30",
+      "date": "Décembre 2026",
+      "title": "Nouveau bourg",
+      "items": [
+        "Le bourg est entièrement redessiné d'après ton plan : remparts à tours entourés d'une douve, un pont à chaque porte, deux avenues pavées qui mènent à la place ronde et sa fontaine.",
+        "Château et cour aux statues dorées (coffre et Prestige), écuries avec enclos, terrain d'entraînement avec mannequins, quartier marchand (auberge, étals, tisserande, hôtel des ventes).",
+        "Étang avec pontons et barques près de la poissonnerie, Tour de l'Ombre avec le téléporteur des donjons, et un quartier des artisans (forge, fonderie, outils, scierie, tannerie)."
+      ]
+    },
     {
       "v": "1.0.29",
       "date": "Décembre 2026",
