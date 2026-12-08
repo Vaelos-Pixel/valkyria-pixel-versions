@@ -1,10 +1,20 @@
 {
-  "version": "1.0.30",
-  "file": "valkyria-1.0.30.zip",
-  "sha256": "0fade8e453b9be136781826809e0560dde3e3f306ba26f7e85dccfc24b167040",
-  "size": 6790118,
-  "notes": "Nouveau bourg",
+  "version": "1.0.31",
+  "file": "valkyria-1.0.31.zip",
+  "sha256": "75f83c8a3403f732d7fc2c26d87299c7ef749f03ff46f3e6e59b174ddcbd00e2",
+  "size": 6790780,
+  "notes": "Le bourg comme sur ton plan",
   "history": [
+    {
+      "v": "1.0.31",
+      "date": "Décembre 2026",
+      "title": "Le bourg comme sur ton plan",
+      "items": [
+        "Le bourg est posé droit comme sur ton image : remparts gris en octogone avec tours et bannières rouges, douve tout autour, avenues en croix et place ronde entourée d'un canal à quatre ponts.",
+        "Herbe verte toute l'année (plus de neige au bourg), le sapin de Noël reste au centre, avec une tour-horloge au nord de la place.",
+        "Château aux toits bleus et cour aux statues dorées, écurie et enclos, terrain d'entraînement, marché, Tour de l'Ombre en flèche gothique, village de pêcheurs, forge et scierie, et des champs avec des fermes hors des murs."
+      ]
+    },
     {
       "v": "1.0.30",
       "date": "Décembre 2026",
