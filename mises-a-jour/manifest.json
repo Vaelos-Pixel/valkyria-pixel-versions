@@ -1,10 +1,19 @@
 {
-  "version": "1.0.34",
-  "file": "valkyria-1.0.34.zip",
-  "sha256": "6c4f6bbcede961bd13a1fd595c6cd2b97349e92c1a0182324cd331abeee75b5a",
-  "size": 6790356,
-  "notes": "Retour du bourg",
+  "version": "1.0.35",
+  "file": "valkyria-1.0.35.zip",
+  "sha256": "0a639a9cb914b9af2f143ad0126b7a4ac911a701353f0e3a80e123a3e7d7516e",
+  "size": 6791830,
+  "notes": "Bourg agrandi",
   "history": [
+    {
+      "v": "1.0.35",
+      "date": "Décembre 2026",
+      "title": "Bourg agrandi",
+      "items": [
+        "Le bourg est un tiers plus grand, à la taille du bourg de ton image : même plan, mêmes quartiers et mêmes bâtiments, avec plus d'espace dans les rues et les places.",
+        "Le sapin de Noël reste au centre et l'herbe reste verte."
+      ]
+    },
     {
       "v": "1.0.34",
       "date": "Décembre 2026",
