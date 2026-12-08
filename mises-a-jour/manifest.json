@@ -1,10 +1,19 @@
 {
-  "version": "1.0.33",
-  "file": "valkyria-1.0.33.zip",
-  "sha256": "0b23171fbf0d1ff342d29235068a533954b1453d28fa49bdf70e7ee8eb373bd2",
-  "size": 8786916,
-  "notes": "Bourg en pixel art",
+  "version": "1.0.34",
+  "file": "valkyria-1.0.34.zip",
+  "sha256": "6c4f6bbcede961bd13a1fd595c6cd2b97349e92c1a0182324cd331abeee75b5a",
+  "size": 6790356,
+  "notes": "Retour du bourg",
   "history": [
+    {
+      "v": "1.0.34",
+      "date": "Décembre 2026",
+      "title": "Retour du bourg",
+      "items": [
+        "Le bourg dessiné en image est retiré : on retrouve le bourg en tuiles du jeu, avec ses remparts, sa douve, ses quartiers et tous les PNJ à leur place.",
+        "Le sapin de Noël reste au centre de la place et l'herbe reste verte."
+      ]
+    },
     {
       "v": "1.0.33",
       "date": "Décembre 2026",
